@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <!-- Cấu hình cơ bản -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- SEO + AEO cơ bản -->
+    <title>Cơm Văn Phòng Phú Food - Cơm trưa ngon, giao nhanh tại TP.HCM</title>
+    <meta
+      name="description"
+      content="Phú Food cung cấp cơm văn phòng ngon, sạch, giá hợp lý. Nhận đặt cơm trưa theo ngày, theo tuần, giao tận nơi tại TP.HCM."
+    />
+    <meta
+      name="keywords"
+      content="cơm văn phòng, cơm trưa văn phòng, đặt cơm online, cơm giao tận nơi, Phú Food"
+    />
+    <meta name="author" content="Bùi Vĩnh Phú" />
+
+    <!-- Open Graph khi chia sẻ link -->
+    <meta property="og:title" content="Cơm Văn Phòng Phú Food" />
+    <meta
+      property="og:description"
+      content="Đặt cơm trưa văn phòng ngon, sạch, giao nhanh tại TP.HCM."
+    />
+    <meta property="og:type" content="website" />
+
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Schema LocalBusiness/FoodEstablishment: giúp AI và Google hiểu đây là web bán đồ ăn -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FoodEstablishment",
+        "name": "Phú Food - Cơm Văn Phòng",
+        "description": "Dịch vụ cơm văn phòng ngon, sạch, giao nhanh tại TP.HCM.",
+        "servesCuisine": "Cơm văn phòng Việt Nam",
+        "priceRange": "30000-55000 VND",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "TP.HCM",
+          "addressCountry": "VN"
+        },
+        "telephone": "0900 000 000",
+        "openingHours": "Mo-Sa 08:00-14:00"
+      }
+    </script>
+
+    <!-- Schema FAQ: tối ưu AEO cho câu hỏi thường gặp -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Phú Food có nhận đặt cơm theo tuần không?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Có. Khách hàng có thể đặt cơm theo ngày hoặc theo tuần để tiết kiệm thời gian và chi phí giao hàng."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Giá một phần cơm văn phòng là bao nhiêu?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Giá một phần cơm dao động từ 35.000đ đến 55.000đ tùy món ăn và combo được chọn."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Phú Food có giao cơm tận nơi không?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Có. Phú Food hỗ trợ giao cơm tận nơi trong khu vực TP.HCM, đặc biệt phù hợp với nhân viên văn phòng."
+            }
+          }
+        ]
+      }
+    </script>
+  </head>
+
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <nav class="navbar">
+        <a href="#" class="logo"> <span>Phú</span> Food </a>
+
+        <button class="menu-btn" id="menuBtn">☰</button>
+
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="#home">Trang chủ</a></li>
+          <li><a href="#menu">Thực đơn</a></li>
+          <li><a href="#about">Giới thiệu</a></li>
+          <li><a href="#faq">Hỏi đáp</a></li>
+          <li><a href="#contact">Đặt cơm</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Hero -->
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-content">
+          <p class="tagline">Cơm trưa văn phòng giao tận nơi</p>
+          <h1>Cơm ngon mỗi ngày cho dân văn phòng</h1>
+
+          <!-- Câu trả lời ngắn kiểu AEO nhưng nội dung vẫn tự nhiên -->
+          <p class="hero-desc">
+            Phú Food chuyên cung cấp cơm văn phòng sạch, ngon, giá hợp lý. Nhận
+            đặt cơm theo ngày, theo tuần và giao tận nơi trong khu vực TP.HCM.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#menu" class="btn primary">Xem thực đơn</a>
+            <a href="#contact" class="btn secondary">Đặt cơm ngay</a>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <h2>Combo hôm nay</h2>
+          <p class="dish-name">Cơm gà sốt mật ong</p>
+          <p class="price">45.000đ</p>
+          <p class="note">Có canh, rau xào và nước uống nhỏ.</p>
+        </div>
+      </section>
+
+      <!-- Menu -->
+      <section class="section" id="menu">
+        <div class="section-title">
+          <p>Thực đơn</p>
+          <h2>Món bán chạy trong tuần</h2>
+        </div>
+
+        <div class="menu-grid">
+          <article class="food-card">
+            <div class="food-img">🍗</div>
+            <h3>Cơm gà sốt mật ong</h3>
+            <p>Cơm trắng, gà áp chảo, rau xào, canh ngày.</p>
+            <strong>45.000đ</strong>
+          </article>
+
+          <article class="food-card">
+            <div class="food-img">🥩</div>
+            <h3>Cơm bò xào hành tây</h3>
+            <p>Bò mềm, hành tây, rau củ, canh thanh đạm.</p>
+            <strong>50.000đ</strong>
+          </article>
+
+          <article class="food-card">
+            <div class="food-img">🐟</div>
+            <h3>Cơm cá kho tiêu</h3>
+            <p>Cá kho đậm vị, rau luộc, nước mắm pha.</p>
+            <strong>42.000đ</strong>
+          </article>
+
+          <article class="food-card">
+            <div class="food-img">🥚</div>
+            <h3>Cơm thịt kho trứng</h3>
+            <p>Thịt kho mềm, trứng, dưa leo, canh rau.</p>
+            <strong>40.000đ</strong>
+          </article>
+
+          <article class="food-card">
+            <div class="food-img">🥗</div>
+            <h3>Combo healthy</h3>
+            <p>Ức gà, trứng, rau củ, cơm gạo lứt.</p>
+            <strong>55.000đ</strong>
+          </article>
+
+          <article class="food-card">
+            <div class="food-img">🍳</div>
+            <h3>Cơm trứng cuộn</h3>
+            <p>Trứng cuộn, xúc xích, rau, canh ngày.</p>
+            <strong>35.000đ</strong>
+          </article>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section class="section about" id="about">
+        <div class="about-content">
+          <p class="small-title">Vì sao chọn Phú Food?</p>
+          <h2>Bữa trưa nhanh gọn, sạch sẽ và đủ chất</h2>
+          <p>
+            Phú Food hướng đến nhân viên văn phòng, sinh viên thực tập và các
+            nhóm làm việc cần bữa trưa tiện lợi. Món ăn được chuẩn bị trong
+            ngày, đóng hộp sạch sẽ và giao đúng khung giờ nghỉ trưa.
+          </p>
+
+          <div class="features">
+            <div>
+              <h3>30 phút</h3>
+              <p>Giao nhanh trong khu vực gần.</p>
+            </div>
+            <div>
+              <h3>35k+</h3>
+              <p>Giá hợp lý cho sinh viên và văn phòng.</p>
+            </div>
+            <div>
+              <h3>6 ngày</h3>
+              <p>Nhận đặt từ thứ 2 đến thứ 7.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Quy trình đặt cơm -->
+      <section class="section">
+        <div class="section-title">
+          <p>Quy trình</p>
+          <h2>Đặt cơm dễ như ăn cơm</h2>
+        </div>
+
+        <div class="steps">
+          <div class="step">
+            <span>1</span>
+            <h3>Chọn món</h3>
+            <p>Xem thực đơn hôm nay và chọn món phù hợp.</p>
+          </div>
+
+          <div class="step">
+            <span>2</span>
+            <h3>Gửi thông tin</h3>
+            <p>Nhập tên, số điện thoại, địa chỉ và số lượng phần.</p>
+          </div>
+
+          <div class="step">
+            <span>3</span>
+            <h3>Nhận cơm</h3>
+            <p>Shipper giao cơm tận nơi trong khung giờ đã hẹn.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="section faq" id="faq">
+        <div class="section-title">
+          <p>Hỏi đáp</p>
+          <h2>Câu hỏi thường gặp</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-question">
+              Phú Food có nhận đặt cơm theo tuần không?
+              <span>+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Có. Khách hàng có thể đặt cơm theo ngày hoặc theo tuần để chủ
+                động bữa trưa và tiết kiệm chi phí.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              Giá một phần cơm văn phòng là bao nhiêu?
+              <span>+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Giá dao động từ 35.000đ đến 55.000đ tùy món. Combo healthy
+                thường có giá cao hơn một chút.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              Có giao cơm tận nơi không?
+              <span>+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Có. Phú Food hỗ trợ giao tận nơi trong khu vực TP.HCM, phù hợp
+                với văn phòng, lớp học hoặc nhóm làm việc.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              Có thể đặt số lượng lớn cho công ty không?
+              <span>+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Có. Với đơn số lượng lớn, khách hàng nên đặt trước ít nhất 1
+                ngày để chuẩn bị món và giao đúng giờ.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section class="section contact" id="contact">
+        <div class="contact-info">
+          <p class="small-title">Đặt cơm</p>
+          <h2>Gửi thông tin đặt cơm</h2>
+          <p>
+            Form này là demo frontend. Khi làm backend thật, dữ liệu có thể gửi
+            về PHP, Java Servlet hoặc Node.js.
+          </p>
+        </div>
+
+        <form class="order-form" id="orderForm">
+          <div class="form-group">
+            <label for="name">Họ tên</label>
+            <input type="text" id="name" placeholder="Nhập họ tên của bạn" />
+            <small class="error" id="nameError"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Số điện thoại</label>
+            <input type="text" id="phone" placeholder="Ví dụ: 0901234567" />
+            <small class="error" id="phoneError"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="dish">Món muốn đặt</label>
+            <select id="dish">
+              <option value="">-- Chọn món --</option>
+              <option>Cơm gà sốt mật ong</option>
+              <option>Cơm bò xào hành tây</option>
+              <option>Cơm cá kho tiêu</option>
+              <option>Cơm thịt kho trứng</option>
+              <option>Combo healthy</option>
+              <option>Cơm trứng cuộn</option>
+            </select>
+            <small class="error" id="dishError"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="quantity">Số lượng</label>
+            <input
+              type="number"
+              id="quantity"
+              min="1"
+              placeholder="Nhập số phần"
+            />
+            <small class="error" id="quantityError"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="address">Địa chỉ giao cơm</label>
+            <textarea
+              id="address"
+              rows="4"
+              placeholder="Nhập địa chỉ giao cơm"
+            ></textarea>
+            <small class="error" id="addressError"></small>
+          </div>
+
+          <button type="submit" class="btn primary submit-btn">
+            Gửi đơn đặt cơm
+          </button>
+
+          <p class="success-message" id="successMessage"></p>
+        </form>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>© 2026 Phú Food - Website demo áp dụng SEO, AEO và AIEO.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
