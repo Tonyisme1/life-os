@@ -1,0 +1,6 @@
+# Bắt buộc cho việc tối ưu AIEO/SEO
+User-agent: *
+Allow: /
+
+# Khai báo đường dẫn sitemap
+Sitemap: https://github.com/Tonyisme1/test_AEO_AIEO.git

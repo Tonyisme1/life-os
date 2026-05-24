@@ -1,0 +1,105 @@
+/* Phần 1: Global Styles & Typography */
+:root {
+  --bg-color: #fcfcfc;
+  --text-primary: #111111;
+  --text-secondary: #555555;
+  --border-color: #e5e5e5;
+  --accent-color: #000000;
+}
+
+body {
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial,
+    sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-primary);
+  line-height: 1.7;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Phần 2: Header */
+header {
+  padding: 60px 0 40px;
+  border-bottom: 1px solid var(--border-color);
+  margin-bottom: 40px;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin: 0 0 8px 0;
+  letter-spacing: -0.02em;
+}
+
+header p {
+  color: var(--text-secondary);
+  font-size: 1.125rem;
+  margin: 0;
+}
+
+/* Phần 3: Sections & Answer Block */
+section {
+  margin-bottom: 48px;
+}
+
+h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 16px;
+  border-bottom: 2px solid var(--text-primary);
+  display: inline-block;
+  padding-bottom: 4px;
+}
+
+.answer-block p {
+  font-size: 1.125rem;
+  background-color: #fff;
+  padding: 16px 20px;
+  border-left: 4px solid var(--accent-color);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+/* Phần 4: Lists & FAQ */
+ul {
+  padding-left: 20px;
+}
+
+ul li {
+  margin-bottom: 12px;
+  color: var(--text-secondary);
+}
+
+ul li strong {
+  color: var(--text-primary);
+}
+
+.faq-item {
+  margin-bottom: 24px;
+}
+
+.faq-item h3 {
+  font-size: 1.125rem;
+  margin: 0 0 8px 0;
+  color: var(--accent-color);
+}
+
+.faq-item p {
+  margin: 0;
+  color: var(--text-secondary);
+}
+
+/* Phần 5: Footer */
+footer {
+  padding: 40px 0;
+  border-top: 1px solid var(--border-color);
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+  text-align: center;
+}
